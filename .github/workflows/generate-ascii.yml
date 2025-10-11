@@ -8,7 +8,7 @@ jobs :
         runs-on: ubuntu-latest
         steps:
         - name: Checkout Repo
-          uses: actions/checkout@v4
+          uses: actions/checkout@v5
 
         - name: List Repo Files
           run: ls -ltra
@@ -16,6 +16,6 @@ jobs :
         - name: Executing shell script
           run: |
             chmod +x ascii-script.sh
-            ./ascii-script.sh
+            .github/workflows/ascii-script.sh
 
         
